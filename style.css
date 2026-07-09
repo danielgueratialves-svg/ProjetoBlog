@@ -1,9 +1,9 @@
 :root {
-    /* Cores inspiradas na seleção (Amarelo, Verde e Azul clássico) */
-    --cor-primaria: #006A4E;     /* Verde bandeira clássico */
-    --cor-secundaria: #FDB913;   /* Amarelo canarinho vibrante */
+    /* Cores inspiradas no Cosmos (Espaço Profundo, Nebulosas e Estrelas) */
+    --cor-primaria: #4f46e5;     /* Roxo Nebulosa vibrante */
+    --cor-secundaria: #38bdf8;   /* Azul Espacial claro / Estelar */
     --cor-fundo: #f8fafc;
-    --cor-texto: #1e293b;
+    --cor-texto: #0f172a;
     --cor-contraste: #ffffff;
     --cor-botao: #e2e8f0;
     --cor-card: #ffffff;
@@ -19,13 +19,14 @@
 }
 
 .tema-escuro {
-    --cor-primaria: #FDB913;     /* Amarelo ganha destaque no tema escuro */
-    --cor-secundaria: #00875F;   /* Verde mais brilhante */
-    --cor-fundo: #0b0f19;
-    --cor-texto: #f1f5f9;
+    /* Tema Espaço Profundo ganha vida aqui */
+    --cor-primaria: #fbbf24;     /* Amarelo Sol/Estrela brilha no escuro */
+    --cor-secundaria: #818cf8;   /* Roxo Neon suave */
+    --cor-fundo: #030712;        /* O preto profundo do vácuo espacial */
+    --cor-texto: #f9fafb;
     --cor-contraste: #111827;
-    --cor-botao: #1e293b;
-    --cor-card: #1e293b;
+    --cor-botao: #1f2937;
+    --cor-card: #111827;         /* Cards escuros como naves espaciais */
 }
 
 body {
@@ -36,8 +37,8 @@ body {
 }
 
 header {
-    background-color: #006A4E; /* Mantém o verde forte de fundo */
-    background-image: linear-gradient(135deg, #006A4E 0%, #004D38 100%);
+    background-color: #0f172a; /* Fundo noite estrelada */
+    background-image: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
     color: #ffffff;
     text-align: center;
     padding: 40px 20px;
@@ -47,7 +48,7 @@ header {
 header h1 {
     font-size: 2.5rem;
     margin-bottom: 10px;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    text-shadow: 2px 2px 8px rgba(99, 102, 241, 0.5); /* Brilho cósmico no título */
 }
 
 header p {
@@ -86,10 +87,10 @@ article {
 
 .tema-escuro article {
     border-top: 4px solid var(--cor-primaria);
-    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    box-shadow: 0 4px 20px rgba(99, 102, 241, 0.15); /* Efeito sutil de brilho nos cards */
 }
 
-/* Substituição das imagens por ícones em formato de emoji escaláveis */
+/* Ícones em formato de emoji escaláveis */
 .emoji-icon {
     font-size: 48px;
     margin-bottom: 16px;
@@ -126,7 +127,7 @@ article p {
 }
 
 .artigo-fonte a {
-    color: #0284c7;
+    color: #2563eb;
     text-decoration: none;
     font-weight: 600;
 }
@@ -136,7 +137,7 @@ article p {
 }
 
 .tema-escuro .artigo-fonte a {
-    color: #38bdf8;
+    color: #60a5fa;
 }
 
 /* Botões de interatividade */
